@@ -1,0 +1,23 @@
+{
+  "discord_webhook_url": "",
+  "discord_mention": "",
+  "headless": false,
+  "dry_run": true,
+  "country": "TW",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "browser_executable_path": "",
+  "browser_profile_dir": "data/browser-profile",
+  "state_path": "data/claimed.json",
+  "log_path": "data/freebie-bot.log",
+  "steam": {
+    "enabled": true,
+    "claim_enabled": true,
+    "max_items_per_run": 20
+  },
+  "epic": {
+    "enabled": true,
+    "claim_enabled": true,
+    "max_items_per_run": 20
+  }
+}

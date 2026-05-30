@@ -1,0 +1,8 @@
+.venv/
+data/browser-profile/
+data/claimed.json
+data/freebie-bot.log
+config.json
+__pycache__/
+*.pyc
+

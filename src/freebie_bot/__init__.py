@@ -1,0 +1,2 @@
+"""Steam/Epic freebie claimer."""
+
